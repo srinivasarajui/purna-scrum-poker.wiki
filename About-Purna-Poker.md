@@ -1,8 +1,3 @@
-
-<h1 align="center">
-  Purna Poker
-</h1>
-
 # Introduction
 
 This is open source implementation of Planning poker.
