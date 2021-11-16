@@ -2,7 +2,7 @@
 
 This is open source implementation of Planning poker.
 
-It is deployed at https://purnapoker-stage.herokuapp.com/
+It is deployed at https://purnapoker.herokuapp.com/
 
 # What is Planning Poker?
 
